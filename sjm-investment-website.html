@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b2a">
+  <meta name="description" content="SJM Investment supplies quality broilers, local chickens and creilers in Wakiso, Mpunga. Retail and wholesale orders welcome.">
+  <title>SJM Investment | Quality Chicken at All Times</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#123b2a;--green2:#1e6544;--gold:#e6b84f;--cream:#fbf8ef;--ink:#17251d;--muted:#647168;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .topbar{background:#0b2a1d;color:#e9f1eb;font-size:.86rem;padding:9px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:var(--green);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 20px #071b1230}
+    .nav{max-width:1180px;margin:auto;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.04em}
+    .brand-mark{width:43px;height:43px;border-radius:13px;background:var(--gold);color:var(--green);display:grid;place-items:center;font-size:1.2rem;font-weight:900}
+    .brand small{display:block;color:#d5e5d9;font-size:.67rem;letter-spacing:.16em;font-weight:600}
+    nav{display:flex;align-items:center;gap:25px;font-size:.93rem;font-weight:600}
+    nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 21px;font-weight:700;transition:.2s}
+    .nav-cta{background:var(--gold);color:var(--green)}
+    .nav-cta:hover,.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+    .menu-btn{display:none;background:none;border:0;color:white;font-size:1.7rem}
+    .hero{background:linear-gradient(90deg,rgba(7,35,23,.93) 0%,rgba(7,35,23,.76) 48%,rgba(7,35,23,.12) 100%),url("https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1900&q=85") center/cover;min-height:590px;display:flex;align-items:center;color:white}
+    .hero-inner{width:1180px;margin:auto;padding:80px 5%}
+    .eyebrow{color:var(--gold);font-size:.8rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;margin-bottom:17px}
+    h1,h2,h3{font-family:"Playfair Display",serif}
+    h1{font-size:clamp(2.7rem,6vw,5.1rem);line-height:1.08;max-width:690px;margin-bottom:20px}
+    h1 span{color:var(--gold)}
+    .hero p{max-width:570px;color:#e5eee8;font-size:1.1rem;margin-bottom:30px}
+    .btn-gold{background:var(--gold);color:var(--green)}
+    .btn-outline{border:1.5px solid #ffffffa8;color:white;margin-left:10px}
+    .btn-outline:hover{background:#ffffff18}
+    .trust-row{display:flex;gap:24px;flex-wrap:wrap;margin-top:40px;color:#f0f5f1;font-size:.9rem}
+    .trust-row span:before{content:"✓";color:var(--gold);font-weight:900;margin-right:8px}
+    .section{padding:85px 5%}
+    .container{max-width:1180px;margin:auto}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 42px}
+    .section-head .eyebrow{color:var(--green2)}
+    h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.15;color:var(--green);margin-bottom:13px}
+    .section-head p{color:var(--muted)}
+    .products{background:var(--cream)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .card{background:white;border-radius:19px;overflow:hidden;box-shadow:0 12px 35px #173b2810;border:1px solid #e9eee8;transition:.25s}
+    .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #173b2820}
+    .card-img{height:230px;background-size:cover;background-position:center;position:relative}
+    .tag{position:absolute;top:16px;left:16px;background:var(--gold);color:var(--green);font-size:.75rem;font-weight:800;padding:7px 12px;border-radius:30px}
+    .card-body{padding:23px}
+    .card h3{font-size:1.55rem;color:var(--green);margin-bottom:7px}
+    .card p{color:var(--muted);font-size:.93rem;min-height:48px}
+    .price{font-size:1.12rem;font-weight:800;color:var(--green2);margin:16px 0}
+    .price small{display:block;font-size:.76rem;color:var(--muted);font-weight:500}
+    .card .btn{width:100%;background:var(--green);color:white}
+    .card .btn:hover{background:var(--green2)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+    .about-photo{min-height:430px;border-radius:22px;background:url("https://images.unsplash.com/photo-1516467508483-a7212f960f1f?auto=format&fit=crop&w=1000&q=85") center/cover;position:relative}
+    .photo-note{position:absolute;bottom:22px;left:22px;background:var(--gold);color:var(--green);padding:15px 19px;border-radius:13px;font-weight:800}
+    .about-copy p{color:var(--muted);margin:15px 0}
+    .benefits{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:25px}
+    .benefit{background:var(--cream);padding:15px;border-radius:12px;font-weight:700;color:var(--green)}
+    .benefit span{color:#b17e16;margin-right:8px}
+    .order-band{background:var(--green);color:white;padding:58px 5%}
+    .order-inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .order-inner h2{color:white;margin-bottom:8px}
+    .order-inner p{color:#d5e5d9}
+    .contact{background:var(--cream)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .contact-card{background:white;border-radius:18px;padding:30px;box-shadow:0 10px 30px #173b2810}
+    .contact-card h3{font-size:1.5rem;color:var(--green);margin-bottom:15px}
+    .contact-line{padding:13px 0;border-bottom:1px solid #edf0eb;color:var(--muted)}
+    .contact-line strong{display:block;color:var(--ink);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}
+    .contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .contact-actions .btn{background:var(--green);color:white}
+    .contact-actions .whatsapp{background:#18864b}
+    footer{background:#092719;color:#d5e5d9;padding:28px 5%;text-align:center;font-size:.88rem}
+    footer strong{color:var(--gold)}
+    .float-wa{position:fixed;right:20px;bottom:20px;background:#168849;color:white;border-radius:50px;padding:14px 19px;font-weight:800;box-shadow:0 8px 25px #0003;z-index:20}
+    @media(max-width:800px){nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--green);padding:20px 5%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}.cards{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:30px}.about-photo{min-height:330px}.order-inner{align-items:flex-start;flex-direction:column}.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:540px){.topbar{justify-content:center;text-align:center}.hero{min-height:620px;background-position:60% center}.hero-inner{padding:65px 6%}.hero p{font-size:1rem}.btn{padding:12px 17px}.btn-outline{margin:10px 0 0}.cards{grid-template-columns:1fr}.section{padding:65px 6%}.benefits{grid-template-columns:1fr}.card-img{height:215px}.trust-row{gap:12px;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>📍 Wakiso, Mpunga, Uganda</span>
+    <span>Call: 0752 475 315 &nbsp; | &nbsp; WhatsApp: 0782 983 872</span>
+  </div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="SJM Investment home">
+        <span class="brand-mark">SJM</span>
+        <span>SJM INVESTMENT<small>QUALITY POULTRY SUPPLY</small></span>
+      </a>
+      <nav id="navLinks">
+        <a href="#home">Home</a><a href="#products">Our Chickens</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/256782983872?text=Hello%20SJM%20Investment%2C%20I%20would%20like%20to%20make%20an%20order.">Order on WhatsApp</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Your trusted poultry partner</div>
+        <h1>Quality Chicken <span>at All Times.</span></h1>
+        <p>Looking for healthy, quality poultry? SJM Investment supplies broilers, local chickens and creilers. Choose retail or wholesale and place your order with us today.</p>
+        <a class="btn btn-gold" href="#products">Explore Our Chickens&nbsp; →</a>
+        <a class="btn btn-outline" href="https://wa.me/256782983872?text=Hello%20SJM%20Investment%2C%20I%20would%20like%20to%20enquire.">Make an Enquiry</a>
+        <div class="trust-row"><span>Retail & wholesale</span><span>Friendly service</span><span>Convenient ordering</span></div>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Fresh choices. Reliable service.</div>
+          <h2>Explore Our Chickens</h2>
+          <p>Choose the poultry that suits your needs. Contact us to confirm current availability, size and final price.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=85')"><span class="tag">Popular choice</span></div>
+            <div class="card-body"><h3>Broiler Chickens</h3><p>Broilers for customers looking for quality poultry for home use, events or business.</p><div class="price">UGX 13,000–50,000<small>Price varies by size and weight.</small></div><a class="btn" href="https://wa.me/256782983872?text=Hello%2C%20I%20am%20interested%20in%20broiler%20chickens.%20Please%20share%20availability%20and%20prices.">Enquire about broilers</a></div>
+          </article>
+          <article class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1516467508483-a7212f960f1f?auto=format&fit=crop&w=900&q=85')"><span class="tag">Traditional favourite</span></div>
+            <div class="card-body"><h3>Local Chickens</h3><p>Local chickens for customers who prefer traditional poultry for their meals and occasions.</p><div class="price">UGX 20,000–45,000<small>Price varies by size and weight.</small></div><a class="btn" href="https://wa.me/256782983872?text=Hello%2C%20I%20am%20interested%20in%20local%20chickens.%20Please%20share%20availability%20and%20prices.">Enquire about local chickens</a></div>
+          </article>
+          <article class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=85')"><span class="tag">Ask for today's price</span></div>
+            <div class="card-body"><h3>Creilers</h3><p>Ask us about available creilers, their sizes and the current price before ordering.</p><div class="price">Price on enquiry<small>Prices vary depending on size and availability.</small></div><a class="btn" href="https://wa.me/256782983872?text=Hello%2C%20I%20am%20interested%20in%20creilers.%20Please%20share%20availability%20and%20prices.">Enquire about creilers</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo"><div class="photo-note">Quality Chicken<br>at All Times</div></div>
+        <div class="about-copy">
+          <div class="eyebrow">Welcome to SJM Investment</div>
+          <h2>Good poultry. Straightforward service.</h2>
+          <p>SJM Investment is a poultry business based in Wakiso, Mpunga. We offer broilers, local chickens and creilers, serving customers who need individual birds as well as bulk quantities.</p>
+          <p>Our promise is simple: <strong>Quality Chicken at All Times.</strong> Contact us to check what is available, get the latest prices and arrange your order.</p>
+          <div class="benefits"><div class="benefit"><span>✓</span> Retail orders welcome</div><div class="benefit"><span>✓</span> Wholesale orders welcome</div><div class="benefit"><span>✓</span> Direct WhatsApp enquiries</div><div class="benefit"><span>✓</span> Based in Wakiso, Mpunga</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-band">
+      <div class="order-inner">
+        <div><h2>Ready to place an order?</h2><p>Message us on WhatsApp to ask about stock, sizes and current prices.</p></div>
+        <a class="btn btn-gold" href="https://wa.me/256782983872?text=Hello%20SJM%20Investment%2C%20I%20would%20like%20to%20place%20an%20order.">Chat with us on WhatsApp&nbsp; →</a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">We are ready to help</div><h2>Contact SJM Investment</h2><p>Get in touch for orders, wholesale enquiries and current product prices.</p></div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Business Information</h3>
+            <div class="contact-line"><strong>Location</strong>Wakiso, Mpunga, Uganda</div>
+            <div class="contact-line"><strong>Telephone</strong><a href="tel:+256752475315">0752 475 315</a></div>
+            <div class="contact-line"><strong>WhatsApp</strong><a href="https://wa.me/256782983872">0782 983 872</a></div>
+            <div class="contact-line"><strong>Orders</strong>Retail and wholesale</div>
+            <div class="contact-actions"><a class="btn" href="tel:+256752475315">Call Now</a><a class="btn whatsapp" href="https://wa.me/256782983872?text=Hello%20SJM%20Investment%2C%20I%20would%20like%20to%20make%20an%20enquiry.">WhatsApp Us</a></div>
+          </div>
+          <div class="contact-card">
+            <h3>How to order</h3>
+            <div class="contact-line"><strong>Step 1</strong>Choose broilers, local chickens or creilers.</div>
+            <div class="contact-line"><strong>Step 2</strong>Message or call us to confirm availability and today's price.</div>
+            <div class="contact-line"><strong>Step 3</strong>Tell us the quantity you need — retail or wholesale.</div>
+            <div class="contact-line"><strong>Step 4</strong>Confirm collection or delivery arrangements directly with us.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> <strong>SJM INVESTMENT</strong> · Quality Chicken at All Times · Wakiso, Mpunga</footer>
+  <a class="float-wa" href="https://wa.me/256782983872?text=Hello%20SJM%20Investment%2C%20I%20need%20help%20with%20an%20order." aria-label="Chat with SJM Investment on WhatsApp">☏ WhatsApp</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+    document.querySelectorAll('#navLinks a').forEach(function(link){
+      link.addEventListener('click', function(){document.getElementById('navLinks').classList.remove('open');});
+    });
+  </script>
+</body>
+</html>
